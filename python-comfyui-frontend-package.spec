@@ -1,5 +1,5 @@
 Name:		python-comfyui-frontend-package
-Version:	1.59.6
+Version:	1.59.15
 Release:	1
 Summary:	Official web frontend for ComfyUI
 License:	GPL-3.0
